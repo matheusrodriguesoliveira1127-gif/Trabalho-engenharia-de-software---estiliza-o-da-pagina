@@ -1,0 +1,25 @@
+body {
+  background-color: lightblue;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+h1 {
+  color: darkblue;
+  font-size: 30px;
+}
+
+.boas-vindas {
+  color: green;
+  font-family: Georgia, serif;
+  font-size: 24px;
+}
+
+#mensagem {
+  color: darkred;
+  background-color: white;
+  font-size: 20px;
+  padding: 10px;
+}
+
+
